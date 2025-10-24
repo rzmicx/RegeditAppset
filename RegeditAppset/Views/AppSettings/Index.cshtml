@@ -1,0 +1,72 @@
+﻿@model AppSettingsModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>App Settings</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f6f8;
+            color: #333;
+            padding: 40px;
+        }
+
+        h2 {
+            color: #222;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #007bff;
+            color: white;
+            text-align: left;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            border-top: 1px solid #ddd;
+        }
+
+        a.btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            transition: 0.2s;
+        }
+
+        a.btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h2>Current Settings</h2>
+    <table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>AppName</td><td>@Model.AppName</td></tr>
+        <tr><td>MaxUser</td><td>@Model.MaxUser</td></tr>
+        <tr><td>EnableFeatureX</td><td>@Model.EnableFeatureX</td></tr>
+    </table>
+
+    <a class="btn" href="/AppSettings/Edit">Edit Settings</a>
+</body>
+</html>

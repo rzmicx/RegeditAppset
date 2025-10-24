@@ -1,0 +1,16 @@
+﻿@{
+    Layout = null;
+}
+
+<h2>Edit AppSettings (JSON)</h2>
+<form method="post">
+    <textarea name="json" rows="20" cols="80">@ViewBag.Json</textarea><br />
+    <button type="submit" class="btn btn-success">Save</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p><strong>@ViewBag.Message</strong></p>
+}
+
+<a href="/AppSettings/Index" class="btn btn-secondary">Back to View</a>
